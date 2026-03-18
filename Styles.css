@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+font-family: Arial, Helvetica, sans-serif;
+background-color: #f8f4ef;
+color: #333;
+line-height: 1.6;
+}
+header{
+    background-color: #8B0000;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+header img{
+width: 80px;
+display: block;
+margin-right : 0;
+}
+nav{
+    background-color: #333;
+}
+nav ul{
+    list-style-type: none;
+    text-align: center;
+}
+nav ul li{
+    display: inline-block;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: inline-block;
+}
+nav ul li a:hover{
+    background-color: #8B0000;
+}
+#active a{
+    background-color: #8B0000;
+}
+main{
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+}
+article{
+    text-align: center;
+    margin-bottom: 30px;
+}
+article img{
+    width: 60%;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+section {
+    text-align: center;
+}
+section h2{
+    margin-bottom: 15px;
+}
+.food{
+    width: 200px;
+    height: 160px;
+    margin: 15px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+section{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+table{
+    width: 100%;
+    margin-bottom: 0 auto 40px auto;
+    display: block;
+}
+tr{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+td{
+    text-align: center;
+}
+td img{
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+td br{
+    margin-bottom: 8px;
+}
+h3{
+    width: 100%;
+    display: block;
+    margin-top: 20px;
+}
+section{
+    text-align: center;
+    display: block;
+}
+.main-image{
+    width: 80%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius:10px;
+}
